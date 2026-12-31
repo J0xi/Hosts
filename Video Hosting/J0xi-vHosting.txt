@@ -1,4 +1,4 @@
-# VIDEO HOSTING
+# === VIDEO HOSTING ===
 # Sources: J0xi
 
 # Blocked sites
@@ -147,8 +147,10 @@
 0.0.0.0	www.vidapi.ru
 ::	www.vidapi.ru
 0.0.0.0	vidapi.site
+0.0.0.0 stream.vidapi.site
 ::	vidapi.site
 0.0.0.0	www.vidapi.site
+0.0.0.0 www.stream.vidapi.site
 ::	www.vidapi.site
 0.0.0.0	vidapi.xyz
 ::	vidapi.xyz
@@ -229,8 +231,10 @@
 0.0.0.0	www.vidplayz.site
 ::	www.vidplayz.site
 0.0.0.0	vidrift.net
+0.0.0.0 embed.vidrift.net
 ::	vidrift.net
 0.0.0.0	www.vidrift.net
+0.0.0.0 www.embed.vidrift.net
 ::	www.vidrift.net
 0.0.0.0	vidrock.net
 ::	vidrock.net
@@ -265,8 +269,10 @@
 0.0.0.0	www.vidsrc.mov
 ::	www.vidsrc.mov
 0.0.0.0	vidsrc.sh
+0.0.0.0 data.vidsrc.sh
 ::	vidsrc.sh
 0.0.0.0	www.vidsrc.sh
+0.0.0.0 www.data.vidsrc.sh
 ::	www.vidsrc.sh
 0.0.0.0	vidsrc.su
 ::	vidsrc.su
@@ -319,13 +325,7 @@
 0.0.0.0 www.vjs.zencdn.net
 ::	www.zencdn.net
 
-data.vidsrc.sh 
 ------------
-
-
 nl2.handmadecare.space 
 nl3.handmadecare.space 
 api.theintrodb.org 
-stream.vidapi.site 
-embed.vidrift.net
-player.vidzee.wtf 
