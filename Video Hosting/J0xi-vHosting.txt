@@ -1,7 +1,6 @@
 # === VIDEO HOSTING ===
 # Sources: J0xi
 
-# Blocked sites
 0.0.0.0	2embed.cc
 ::	2embed.cc
 0.0.0.0	www.2embed.cc
@@ -81,8 +80,12 @@
 0.0.0.0 www.api.gizmott.com
 ::	www.gizmott.com
 0.0.0.0	handmadecare.space
+0.0.0.0 nl2.handmadecare.space 
+0.0.0.0 nl3.handmadecare.space 
 ::	handmadecare.space
 0.0.0.0	www.handmadecare.space
+0.0.0.0 www.nl2.handmadecare.space
+0.0.0.0 www.nl3.handmadecare.space
 ::	www.handmadecare.space
 0.0.0.0	jwplayer.com
 0.0.0.0 cdn.jwplayer.com
@@ -119,8 +122,10 @@
 0.0.0.0	www.stellardraftnexus.com
 ::	www.stellardraftnexus.com
 0.0.0.0	theintrodb.org
+0.0.0.0 api.theintrodb.org
 ::	theintrodb.org
 0.0.0.0	www.theintrodb.org
+0.0.0.0 www.api.theintrodb.org
 ::	www.theintrodb.org
 0.0.0.0	tmdb.org
 0.0.0.0 api.tmdb.org
@@ -324,8 +329,4 @@
 0.0.0.0	www.zencdn.net
 0.0.0.0 www.vjs.zencdn.net
 ::	www.zencdn.net
-
-------------
-nl2.handmadecare.space 
-nl3.handmadecare.space 
-api.theintrodb.org 
+--------
