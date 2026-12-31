@@ -1,1 +1,32 @@
+# TWITCH
+# Sources: J0xi & HOTS Built-in
 
+api.twitch.tv 
+assets.twitch.tv 
+clips.twitch.tv 
+countess.twitch.tv 
+embed.twitch.tv 
+extensions-discovery-images.twitch.tv 
+global.poe.live-video.net 
+gql.twitch.tv 
+hermes.twitch.tv 
+id.twitch.tv 
+irc-ws.chat.twitch.tv 
+jtvnw.net 
+k.twitchcdn.net 
+m.twitch.tv 
+panels.twitch.tv 
+passport.twitch.tv 
+player.twitch.tv 
+pubsub-edge.twitch.tv 
+science.twitch.tv 
+spade.twitch.tv 
+static-cdn.jtvnw.net 
+supervisor.ext-twitch.tv 
+ttvnw.net 
+twitch.tv 
+twitchcdn.net 
+usher.ttvnw.net 
+vod-metro.twitch.tv 
+vod-secure.twitch.tv 
+www.twitch.tv 
