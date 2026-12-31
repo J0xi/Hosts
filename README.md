@@ -1,5 +1,5 @@
 # Hosts
 
-Hosts file formatted domain lists for use by SwitchHosts
+Domains lists in Hosts file format
 
-Website Blocker Generator in Hosts File Format w/t www & ipv6 variations: https://www.togglehosts.com/en/tools/block-websites-hosts-file-generator
+ToggleHosts's Website Blocker Generator in Hosts file format: https://www.togglehosts.com/en/tools/block-websites-hosts-file-generator
