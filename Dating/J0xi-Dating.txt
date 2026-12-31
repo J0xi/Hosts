@@ -1,34 +1,116 @@
 # DATING SITES
 # Sources: J0xi + In-built HOTS
 
-academicsingles.pl 
-adultfriendfinder.com 
-ashleymadison.com 
-badoo.com 
-bumble.com 
-coffeemeetsbagel.com 
-edarling.pl 
-eharmony.com 
-erodate.pl 
-feeld.co 
-flirt.pl 
-gotinder.com 
-grindr.com 
-happn.com 
-hinge.co 
-lovoo.com 
-match.com 
-meetme.com 
-okcupid.com 
-pof.com 
-skout.com 
-sympatia.onet.pl 
-sympatia.pl 
-tinder.com 
-zaadoptujfaceta.pl 
-zbiornik.com 
-zoosk.com 
-zaadoptujfaceta.pl 
-zbiornik.com 
-zbiornik.pw 
-zoosk.com 
+0.0.0.0	academicsingles.pl
+::	academicsingles.pl
+0.0.0.0	www.academicsingles.pl
+::	www.academicsingles.pl
+0.0.0.0	adultfriendfinder.com
+::	adultfriendfinder.com
+0.0.0.0	www.adultfriendfinder.com
+::	www.adultfriendfinder.com
+0.0.0.0	ashleymadison.com
+::	ashleymadison.com
+0.0.0.0	www.ashleymadison.com
+::	www.ashleymadison.com
+0.0.0.0	badoo.com
+::	badoo.com
+0.0.0.0	www.badoo.com
+::	www.badoo.com
+0.0.0.0	bumble.com
+::	bumble.com
+0.0.0.0	www.bumble.com
+::	www.bumble.com
+0.0.0.0	coffeemeetsbagel.com
+::	coffeemeetsbagel.com
+0.0.0.0	www.coffeemeetsbagel.com
+::	www.coffeemeetsbagel.com
+0.0.0.0	edarling.pl
+::	edarling.pl
+0.0.0.0	www.edarling.pl
+::	www.edarling.pl
+0.0.0.0	eharmony.com
+::	eharmony.com
+0.0.0.0	www.eharmony.com
+::	www.eharmony.com
+0.0.0.0	erodate.pl
+::	erodate.pl
+0.0.0.0	www.erodate.pl
+::	www.erodate.pl
+0.0.0.0	feeld.co
+::	feeld.co
+0.0.0.0	www.feeld.co
+::	www.feeld.co
+0.0.0.0	flirt.pl
+::	flirt.pl
+0.0.0.0	www.flirt.pl
+::	www.flirt.pl
+0.0.0.0	gotinder.com
+::	gotinder.com
+0.0.0.0	www.gotinder.com
+::	www.gotinder.com
+0.0.0.0	grindr.com
+::	grindr.com
+0.0.0.0	www.grindr.com
+::	www.grindr.com
+0.0.0.0	happn.com
+::	happn.com
+0.0.0.0	www.happn.com
+::	www.happn.com
+0.0.0.0	hinge.co
+::	hinge.co
+0.0.0.0	www.hinge.co
+::	www.hinge.co
+0.0.0.0	lovoo.com
+::	lovoo.com
+0.0.0.0	www.lovoo.com
+::	www.lovoo.com
+0.0.0.0	match.com
+::	match.com
+0.0.0.0	www.match.com
+::	www.match.com
+0.0.0.0	meetme.com
+::	meetme.com
+0.0.0.0	www.meetme.com
+::	www.meetme.com
+0.0.0.0	okcupid.com
+::	okcupid.com
+0.0.0.0	www.okcupid.com
+::	www.okcupid.com
+0.0.0.0	pof.com
+::	pof.com
+0.0.0.0	www.pof.com
+::	www.pof.com
+0.0.0.0	skout.com
+::	skout.com
+0.0.0.0	www.skout.com
+::	www.skout.com
+0.0.0.0	sympatia.onet.pl
+::	sympatia.onet.pl
+0.0.0.0	www.sympatia.onet.pl
+::	www.sympatia.onet.pl
+0.0.0.0	sympatia.pl
+::	sympatia.pl
+0.0.0.0	www.sympatia.pl
+::	www.sympatia.pl
+0.0.0.0	tinder.com
+::	tinder.com
+0.0.0.0	www.tinder.com
+::	www.tinder.com
+0.0.0.0	zaadoptujfaceta.pl
+::	zaadoptujfaceta.pl
+0.0.0.0	www.zaadoptujfaceta.pl
+::	www.zaadoptujfaceta.pl
+0.0.0.0	zbiornik.com
+::	zbiornik.com
+0.0.0.0	www.zbiornik.com
+::	www.zbiornik.com
+0.0.0.0	zoosk.com
+::	zoosk.com
+0.0.0.0	www.zoosk.com
+::	www.zoosk.com
+0.0.0.0	zbiornik.pw
+::	zbiornik.pw
+0.0.0.0	www.zbiornik.pw
+::	www.zbiornik.pw
+
