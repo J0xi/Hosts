@@ -13,8 +13,8 @@
 ::	www.anonstories.org
 
 0.0.0.0	anonstories.com
-::	anonstories.com
 0.0.0.0	www.anonstories.com
+::	anonstories.com
 ::	www.anonstories.com
 
 0.0.0.0	anonyig.com
