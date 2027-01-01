@@ -5,6 +5,7 @@
 # Raw: https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/Adult/J0xi-Streaming.txt
 # Sources: J0xi
 # ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
+# D
 
 0.0.0.0	dailymotion.com
 ::	dailymotion.com
@@ -18,10 +19,18 @@
 ::	dmcdn.net
 0.0.0.0	www.dmcdn.net
 ::	www.dmcdn.net
+
+# =================================================================================================================
+# G
+
 0.0.0.0	gostream.mobi
 ::	gostream.mobi
 0.0.0.0	www.gostream.mobi
 ::	www.gostream.mobi
+
+# =================================================================================================================
+# M
+
 0.0.0.0	mapple.fun
 ::	mapple.fun
 0.0.0.0	www.mapple.fun
@@ -30,20 +39,36 @@
 ::	mappletv.uk
 0.0.0.0	www.mappletv.uk
 ::	www.mappletv.uk
+
+# =================================================================================================================
+# N
+
 0.0.0.0	netflix.com
 ::	netflix.com
 0.0.0.0	www.netflix.com
 ::	www.netflix.com
+
+# =================================================================================================================
+# O
+
 0.0.0.0	opensubtitles.org
 ::	opensubtitles.org
 0.0.0.0	www.opensubtitles.org
 ::	www.opensubtitles.org
+
+# =================================================================================================================
+# P
+
 0.0.0.0	poppo.tv
 0.0.0.0 analytics.poppo.tv
 ::	poppo.tv
 0.0.0.0	www.poppo.tv
 0.0.0.0 www.analytics.poppo.tv
 ::	www.poppo.tv
+
+# =================================================================================================================
+# S
+
 0.0.0.0	streamingnow.mov
 ::	streamingnow.mov
 0.0.0.0	www.streamingnow.mov
@@ -52,10 +77,18 @@
 ::	streamix.club
 0.0.0.0	www.streamix.club
 ::	www.streamix.club
+
+# =================================================================================================================
+# T
+
 0.0.0.0	thesubtitledb.org
 ::	thesubtitledb.org
 0.0.0.0	www.thesubtitledb.org
 ::	www.thesubtitledb.org
+
+# =================================================================================================================
+# W
+
 0.0.0.0	wowstreamingsofast.lol
 ::	wowstreamingsofast.lol
 0.0.0.0	www.wowstreamingsofast.lol
