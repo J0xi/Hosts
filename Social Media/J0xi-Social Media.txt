@@ -1040,7 +1040,7 @@ z-p42-scontent-yyz1-1.cdninstagram.com
 z-p42-scontent.cdninstagram.com 
 z-p42-static.cdninstagram.com 
 
-
+=========================================================
 # === REDDIT ===
 # Sources: HOTS Bult-In
 
@@ -1188,6 +1188,7 @@ web.snapchat.com
 webattachments.snapchat.com 
 www.snapchat.com 
 
+=========================================================
 # === TIKTOK == 
 # Sources: HOTS Built-In
 
