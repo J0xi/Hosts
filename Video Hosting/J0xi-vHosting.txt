@@ -181,6 +181,14 @@
 # =================================================================================================================
 # M
 
+0.0.0.0	mapple.fun
+::	mapple.fun
+0.0.0.0	www.mapple.fun
+::	www.mapple.fun
+0.0.0.0	mappletv.uk
+::	mappletv.uk
+0.0.0.0	www.mappletv.uk
+::	www.mappletv.uk
 0.0.0.0	mixdroop.net
 ::	mixdroop.net
 0.0.0.0	www.mixdroop.net
