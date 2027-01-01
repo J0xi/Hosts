@@ -8,9 +8,10 @@
 # A
 
 0.0.0.0	anonstories.org
-::	anonstories.org
 0.0.0.0	www.anonstories.org
+::	anonstories.org
 ::	www.anonstories.org
+
 0.0.0.0	anonstories.com
 ::	anonstories.com
 0.0.0.0	www.anonstories.com
