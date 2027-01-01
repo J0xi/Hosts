@@ -539,29 +539,29 @@
 # =================================================================================================================
 # W
 
-0.0.0.0	wowstreamingsofast.lol
-::	wowstreamingsofast.lol
 0.0.0.0	www.wowstreamingsofast.lol
+0.0.0.0	wowstreamingsofast.lol
 ::	www.wowstreamingsofast.lol
+::	wowstreamingsofast.lol
 
 # =================================================================================================================
 # Y
 
-0.0.0.0	yapgrid.com
-::	yapgrid.com
 0.0.0.0	www.yapgrid.com
+0.0.0.0	yapgrid.com
 ::	www.yapgrid.com
-0.0.0.0	yenime.net
-::	yenime.net
+::	yapgrid.com
 0.0.0.0	www.yenime.net
+0.0.0.0	yenime.net
 ::	www.yenime.net
+::	yenime.net
 
 # =================================================================================================================
 # Z
 
-0.0.0.0	zencdn.net
-0.0.0.0 vjs.zencdn.net
-::	zencdn.net
 0.0.0.0	www.zencdn.net
 0.0.0.0 www.vjs.zencdn.net
+0.0.0.0	zencdn.net
+0.0.0.0 vjs.zencdn.net
 ::	www.zencdn.net
+::	zencdn.net
