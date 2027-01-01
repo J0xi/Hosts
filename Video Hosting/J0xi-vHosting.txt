@@ -71,6 +71,12 @@
 ::	cinextream.cc
 0.0.0.0	www.cinextream.cc
 ::	www.cinextream.cc
+0.0.0.0 cinezo.live
+0.0.0.0 player.cinezo.live
+::	cinezo.live
+0.0.0.0 www.cinezo.live
+0.0.0.0 www.player.cinezo.live
+::	wwww.cinezo.live
 
 # =================================================================================================================
 # D
