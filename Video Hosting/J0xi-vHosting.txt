@@ -107,6 +107,10 @@
 # =================================================================================================================
 # G
 
+0.0.0.0 ghostplayer.store
+::	ghostplayer.store
+0.0.0.0 www.ghostplayer.store
+::	www.ghostplayer.store
 0.0.0.0	gizmott.com
 0.0.0.0 api.gizmott.com 
 ::	gizmott.com
