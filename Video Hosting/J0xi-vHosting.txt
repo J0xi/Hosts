@@ -113,6 +113,10 @@
 # =================================================================================================================
 # F
 
+0.0.0.0	flikhub.net
+::	flikhub.net
+0.0.0.0	www.flikhub.net
+::	www.flikhub.net
 0.0.0.0	frembed.blog
 ::	frembed.blog
 0.0.0.0	www.frembed.blog
@@ -205,6 +209,10 @@
 ::	primesrc.me
 0.0.0.0	www.primesrc.me
 ::	www.primesrc.me
+0.0.0.0	punkflix.net
+::	punkflix.net
+0.0.0.0	www.punkflix.net
+::	www.punkflix.net
 
 # =================================================================================================================
 # R
