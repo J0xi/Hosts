@@ -1,7 +1,6 @@
 # === CHAT ===
-# Sources: HOTS Built-In
+# Sources: J0xi & HOTS Built-In
 
-# Blocked sites
 0.0.0.0	bazoocam.org
 ::	bazoocam.org
 0.0.0.0	www.bazoocam.org
