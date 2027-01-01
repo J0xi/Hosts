@@ -1,5 +1,6 @@
 # Hosts
 
-Blocked domains lists in Hosts file format
+Lists of blocked domains in Hosts file format. 
+Used by SwitchHosts as an added layer of protection.
 
 ToggleHosts's Website Blocker Generator: https://www.togglehosts.com/en/tools/block-websites-hosts-file-generator
