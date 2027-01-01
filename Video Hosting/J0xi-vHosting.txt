@@ -47,6 +47,10 @@
 ::	b-cdn.net
 0.0.0.0	www.b-cdn.net
 ::	www.b-cdn.net
+0.0.0.0 bamgrid.com
+::	bamgrid.com
+0.0.0.0 www.bamgrid.com
+::	www.bamgrid.com
 0.0.0.0	bingeapi.st
 ::	bingeapi.st
 0.0.0.0	www.bingeapi.st
