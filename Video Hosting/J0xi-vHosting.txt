@@ -167,12 +167,20 @@
 # =================================================================================================================
 # J
 
+0.0.0.0 jwpcdn.com
+::	jwpcdn.com
+0.0.0.0 www.jwpcdn.com
+::	www.jwpcdn.com
 0.0.0.0	jwplayer.com
 0.0.0.0 cdn.jwplayer.com
 ::	jwplayer.com
 0.0.0.0	www.jwplayer.com
 0.0.0.0 www.cdn.jwplayer.com
 ::	www.jwplayer.com
+0.0.0.0	jwpltx.com
+::	jwpltx.com
+0.0.0.0	www.jwpltx.com
+::	www.jwpltx.com
 
 # =================================================================================================================
 # K
@@ -263,6 +271,10 @@
 # =================================================================================================================
 # S
 
+0.0.0.0	stellarconductornexus.com
+::	stellarconductornexus.com
+0.0.0.0	www.stellarconductornexus.com
+::	www.stellarconductornexus.com
 0.0.0.0	stellardraftnexus.com
 ::	stellardraftnexus.com
 0.0.0.0	www.stellardraftnexus.com
@@ -509,6 +521,10 @@
 ::	vixsrc.to
 0.0.0.0	www.vixsrc.to
 ::	www.vixsrc.to
+0.0.0.0	voxzer.org
+::	voxzer.org
+0.0.0.0	www.voxzer.org
+::	www.voxzer.org
 0.0.0.0	vscdn.xyz
 ::	vscdn.xyz
 0.0.0.0	www.vscdn.xyz
