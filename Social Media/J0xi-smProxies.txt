@@ -5,39 +5,8 @@
 # Raw: https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/Adult/J0xi-smProxies.txt
 # Sources: J0xi
 # ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
+# A
 
-0.0.0.0	anonyig.com
-::	anonyig.com
-0.0.0.0	www.anonyig.com
-::	www.anonyig.com
-0.0.0.0	insta-stories-viewer.com
-::	insta-stories-viewer.com
-0.0.0.0	www.insta-stories-viewer.com
-::	www.insta-stories-viewer.com
-0.0.0.0	story-navigation.com
-::	story-navigation.com
-0.0.0.0	www.story-navigation.com
-::	www.story-navigation.com
-0.0.0.0	inflact.com
-::	inflact.com
-0.0.0.0	www.inflact.com
-::	www.inflact.com
-0.0.0.0	insta-stories.io
-::	insta-stories.io
-0.0.0.0	www.insta-stories.io
-::	www.insta-stories.io
-0.0.0.0	anonyig.io
-::	anonyig.io
-0.0.0.0	www.anonyig.io
-::	www.anonyig.io
-0.0.0.0	dolphinradar.com
-::	dolphinradar.com
-0.0.0.0	www.dolphinradar.com
-::	www.dolphinradar.com
-0.0.0.0	igexport.com
-::	igexport.com
-0.0.0.0	www.igexport.com
-::	www.igexport.com
 0.0.0.0	anonstories.org
 ::	anonstories.org
 0.0.0.0	www.anonstories.org
@@ -46,14 +15,69 @@
 ::	anonstories.com
 0.0.0.0	www.anonstories.com
 ::	www.anonstories.com
+
+0.0.0.0	anonyig.com
+::	anonyig.com
+0.0.0.0	www.anonyig.com
+::	www.anonyig.com
+
+# =================================================================================================================
+# D
+
+0.0.0.0	dolphinradar.com
+::	dolphinradar.com
+0.0.0.0	www.dolphinradar.com
+::	www.dolphinradar.com
+
 0.0.0.0	dumpor.io
 ::	dumpor.io
 0.0.0.0	www.dumpor.io
 ::	www.dumpor.io
+
+# =================================================================================================================
+# I
+
+0.0.0.0	igexport.com
+::	igexport.com
+0.0.0.0	www.igexport.com
+::	www.igexport.com
+0.0.0.0	inflact.com
+::	inflact.com
+0.0.0.0	www.inflact.com
+::	www.inflact.com
+0.0.0.0	insmask.com
+::	insmask.com
+0.0.0.0	www.insmask.com
+::	www.insmask.com
+0.0.0.0	insnoop.com
+::	insnoop.com
+0.0.0.0	www.insnoop.com
+::	www.insnoop.com
+0.0.0.0	insta-stories.io
+::	insta-stories.io
+0.0.0.0	www.insta-stories.io
+::	www.insta-stories.io
+0.0.0.0	insta-stories-viewer.com
+::	insta-stories-viewer.com
+0.0.0.0	www.insta-stories-viewer.com
+::	www.insta-stories-viewer.com
+
+# =================================================================================================================
+# S
+
+0.0.0.0	story-navigation.com
+::	story-navigation.com
+0.0.0.0	www.story-navigation.com
+::	www.story-navigation.com
+
+# =================================================================================================================
+# V
+
 0.0.0.0	viewsocials.com
 ::	viewsocials.com
 0.0.0.0	www.viewsocials.com
 ::	www.viewsocials.com
+
 0.0.0.0	storynavigation.com
 ::	storynavigation.com
 0.0.0.0	www.storynavigation.com
@@ -62,66 +86,87 @@
 ::	storiesig.com
 0.0.0.0	www.storiesig.com
 ::	www.storiesig.com
-0.0.0.0	insmask.com
-::	insmask.com
-0.0.0.0	www.insmask.com
-::	www.insmask.com
+
+# =================================================================================================================
+# M
+
 0.0.0.0	mollygram.com
 ::	mollygram.com
 0.0.0.0	www.mollygram.com
 ::	www.mollygram.com
-0.0.0.0	storiesig.info
-::	storiesig.info
-0.0.0.0	www.storiesig.info
-::	www.storiesig.info
+
+# =================================================================================================================
+# P
+
 0.0.0.0	pathsocial.com
 ::	pathsocial.com
 0.0.0.0	www.pathsocial.com
 ::	www.pathsocial.com
+
+# =================================================================================================================
+# S
+
+0.0.0.0	storiesig.info
+::	storiesig.info
+0.0.0.0	www.storiesig.info
+::	www.storiesig.info
+
+
 0.0.0.0	storiesdown.org
 ::	storiesdown.org
 0.0.0.0	www.storiesdown.org
 ::	www.storiesdown.org
+
 0.0.0.0	save-free.com
 ::	save-free.com
 0.0.0.0	www.save-free.com
 ::	www.save-free.com
+
 0.0.0.0	insnoop.com
 ::	insnoop.com
 0.0.0.0	www.insnoop.com
 ::	www.insnoop.com
+
 0.0.0.0	anonystory.com
 ::	anonystory.com
 0.0.0.0	www.anonystory.com
 ::	www.anonystory.com
+
 0.0.0.0	igstoryviewer.to
 ::	igstoryviewer.to
 0.0.0.0	www.igstoryviewer.to
 ::	www.igstoryviewer.to
+
 0.0.0.0	stalkio.co
 ::	stalkio.co
 0.0.0.0	www.stalkio.co
 ::	www.stalkio.co
+
 0.0.0.0	easyinstaview.com
 ::	easyinstaview.com
 0.0.0.0	www.easyinstaview.com
 ::	www.easyinstaview.com
+
 0.0.0.0	anonimostory.com
 ::	anonimostory.com
 0.0.0.0	www.anonimostory.com
 ::	www.anonimostory.com
+
 0.0.0.0	viewri.com
 ::	viewri.com
 0.0.0.0	www.viewri.com
 ::	www.viewri.com
+
 0.0.0.0	imginn.com
 ::	imginn.com
 0.0.0.0	www.imginn.com
 ::	www.imginn.com
+
 0.0.0.0	anonstoryviewer.app
 ::	anonstoryviewer.app
 0.0.0.0	www.anonstoryviewer.app
 ::	www.anonstoryviewer.app
+
 0.0.0.0	unfollowcheck.com
 ::	unfollowcheck.com
 0.0.0.0	www.unfollowcheck.com
@@ -1510,14 +1555,17 @@
 ::	inum.com
 0.0.0.0	www.inum.com
 ::	www.inum.com
+
 0.0.0.0	goread.io
 ::	goread.io
 0.0.0.0	www.goread.io
 ::	www.goread.io
+
 0.0.0.0	gramhir.pro
 ::	gramhir.pro
 0.0.0.0	www.gramhir.pro
 ::	www.gramhir.pro
+
 0.0.0.0	instastories.io
 ::	instastories.io
 0.0.0.0	www.instastories.io
