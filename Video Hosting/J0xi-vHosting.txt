@@ -258,6 +258,10 @@
 0.0.0.0	www.themoviedb.org
 0.0.0.0 www.api.themoviedb.org
 ::	www.themoviedb.org
+0.0.0.0	thesubtitledb.org
+::	thesubtitledb.org
+0.0.0.0	www.thesubtitledb.org
+::	www.thesubtitledb.org
 0.0.0.0	tmdb.org
 0.0.0.0 api.tmdb.org
 0.0.0.0 image.tmdb.org
