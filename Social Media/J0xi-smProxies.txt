@@ -7,10 +7,10 @@
 # ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
 # A
 
-0.0.0.0	anonstories.org
-0.0.0.0	www.anonstories.org
-::	anonstories.org
-::	www.anonstories.org
+0.0.0.0	www.anonyig.com
+0.0.0.0	anonyig.com
+::	www.anonyig.com
+::	anonyig.com
 
 0.0.0.0	anonstories.com
 0.0.0.0	www.anonstories.com
@@ -111,7 +111,6 @@
 ::	storiesig.info
 0.0.0.0	www.storiesig.info
 ::	www.storiesig.info
-
 
 0.0.0.0	storiesdown.org
 ::	storiesdown.org
@@ -287,326 +286,407 @@
 ::	iganony.net
 0.0.0.0	www.iganony.net
 ::	www.iganony.net
+
 0.0.0.0	goonview.com
 ::	goonview.com
 0.0.0.0	www.goonview.com
 ::	www.goonview.com
+
 0.0.0.0	scrapecreators.com
 ::	scrapecreators.com
 0.0.0.0	www.scrapecreators.com
 ::	www.scrapecreators.com
+
 0.0.0.0	snapgram.io
 ::	snapgram.io
 0.0.0.0	www.snapgram.io
 ::	www.snapgram.io
+
 0.0.0.0	gramiewer.com
 ::	gramiewer.com
 0.0.0.0	www.gramiewer.com
 ::	www.gramiewer.com
+
 0.0.0.0	igdetective.com
 ::	igdetective.com
 0.0.0.0	www.igdetective.com
 ::	www.igdetective.com
+
 0.0.0.0	peekviewer.com
 ::	peekviewer.com
 0.0.0.0	www.peekviewer.com
 ::	www.peekviewer.com
+
 0.0.0.0	fastdl.app
 ::	fastdl.app
 0.0.0.0	www.fastdl.app
 ::	www.fastdl.app
+
 0.0.0.0	upgrow.com
 ::	upgrow.com
 0.0.0.0	www.upgrow.com
 ::	www.upgrow.com
+
 0.0.0.0	views4you.com
 ::	views4you.com
 0.0.0.0	www.views4you.com
 ::	www.views4you.com
+
 0.0.0.0	klupt.io
 ::	klupt.io
 0.0.0.0	www.klupt.io
 ::	www.klupt.io
+
 0.0.0.0	accountviewer.org
 ::	accountviewer.org
 0.0.0.0	www.accountviewer.org
 ::	www.accountviewer.org
+
 0.0.0.0	profilelookup.in
 ::	profilelookup.in
 0.0.0.0	www.profilelookup.in
 ::	www.profilelookup.in
+
 0.0.0.0	igprofileviewer.org
 ::	igprofileviewer.org
 0.0.0.0	www.igprofileviewer.org
 ::	www.igprofileviewer.org
+
 0.0.0.0	socialspy.org
 ::	socialspy.org
 0.0.0.0	www.socialspy.org
 ::	www.socialspy.org
+
 0.0.0.0	igviewers.com
 ::	igviewers.com
 0.0.0.0	www.igviewers.com
 ::	www.igviewers.com
+
 0.0.0.0	swioz.com
 ::	swioz.com
 0.0.0.0	www.swioz.com
 ::	www.swioz.com
+
 0.0.0.0	igviewer.net
 ::	igviewer.net
 0.0.0.0	www.igviewer.net
 ::	www.igviewer.net
+
 0.0.0.0	anonymouslyigviewer.com
 ::	anonymouslyigviewer.com
 0.0.0.0	www.anonymouslyigviewer.com
 ::	www.anonymouslyigviewer.com
+
 0.0.0.0	instagramprofileviewer.ph
 ::	instagramprofileviewer.ph
 0.0.0.0	www.instagramprofileviewer.ph
 ::	www.instagramprofileviewer.ph
+
 0.0.0.0	igviewer.de
 ::	igviewer.de
 0.0.0.0	www.igviewer.de
 ::	www.igviewer.de
+
 0.0.0.0	profileviewer.in
 ::	profileviewer.in
 0.0.0.0	www.profileviewer.in
 ::	www.profileviewer.in
+
 0.0.0.0	viewer-ig.com
 ::	viewer-ig.com
 0.0.0.0	www.viewer-ig.com
 ::	www.viewer-ig.com
+
 0.0.0.0	instagramviewer.com
 ::	instagramviewer.com
 0.0.0.0	www.instagramviewer.com
 ::	www.instagramviewer.com
+
 0.0.0.0	rizzyview.com
 ::	rizzyview.com
 0.0.0.0	www.rizzyview.com
 ::	www.rizzyview.com
+
 0.0.0.0	instapviewer.com
 ::	instapviewer.com
 0.0.0.0	www.instapviewer.com
 ::	www.instapviewer.com
+
 0.0.0.0	instagram-private-account-viewer.ph
 ::	instagram-private-account-viewer.ph
 0.0.0.0	www.instagram-private-account-viewer.ph
 ::	www.instagram-private-account-viewer.ph
+
 0.0.0.0	gwaa.net
 ::	gwaa.net
 0.0.0.0	www.gwaa.net
 ::	www.gwaa.net
+
 0.0.0.0	instagram-profile-viewer-feature.ph
 ::	instagram-profile-viewer-feature.ph
 0.0.0.0	www.instagram-profile-viewer-feature.ph
 ::	www.instagram-profile-viewer-feature.ph
+
 0.0.0.0	insta-view.de
 ::	insta-view.de
 0.0.0.0	www.insta-view.de
 ::	www.insta-view.de
+
 0.0.0.0	imglooker.com
 ::	imglooker.com
 0.0.0.0	www.imglooker.com
 ::	www.imglooker.com
+
 0.0.0.0	igaccountviewer.com
 ::	igaccountviewer.com
 0.0.0.0	www.igaccountviewer.com
 ::	www.igaccountviewer.com
+
 0.0.0.0	instaprofileviewer.com
 ::	instaprofileviewer.com
 0.0.0.0	www.instaprofileviewer.com
 ::	www.instaprofileviewer.com
+
 0.0.0.0	storyviewer.com
 ::	storyviewer.com
 0.0.0.0	www.storyviewer.com
 ::	www.storyviewer.com
+
 0.0.0.0	commentgrid.com
 ::	commentgrid.com
 0.0.0.0	www.commentgrid.com
 ::	www.commentgrid.com
+
 0.0.0.0	instanavigation.app
 ::	instanavigation.app
 0.0.0.0	www.instanavigation.app
 ::	www.instanavigation.app
+
 0.0.0.0	theanonyviewer.com
 ::	theanonyviewer.com
 0.0.0.0	www.theanonyviewer.com
 ::	www.theanonyviewer.com
+
 0.0.0.0	easycomment.ai
 ::	easycomment.ai
 0.0.0.0	www.easycomment.ai
 ::	www.easycomment.ai
+
 0.0.0.0	instazoomer.de
 ::	instazoomer.de
 0.0.0.0	www.instazoomer.de
 ::	www.instazoomer.de
+
 0.0.0.0	instapeeka.com
 ::	instapeeka.com
 0.0.0.0	www.instapeeka.com
 ::	www.instapeeka.com
+
 0.0.0.0	instaviewer.io
 ::	instaviewer.io
 0.0.0.0	www.instaviewer.io
 ::	www.instaviewer.io
+
 0.0.0.0	instaninja.net
 ::	instaninja.net
 0.0.0.0	www.instaninja.net
 ::	www.instaninja.net
+
 0.0.0.0	ig-stories-viewer.org
 ::	ig-stories-viewer.org
 0.0.0.0	www.ig-stories-viewer.org
 ::	www.ig-stories-viewer.org
+
 0.0.0.0	insta-story-viewer.org
 ::	insta-story-viewer.org
 0.0.0.0	www.insta-story-viewer.org
 ::	www.insta-story-viewer.org
+
 0.0.0.0	instagramwebviewer.ph
 ::	instagramwebviewer.ph
 0.0.0.0	www.instagramwebviewer.ph
 ::	www.instagramwebviewer.ph
+
 0.0.0.0	instaviewer.net
 ::	instaviewer.net
 0.0.0.0	www.instaviewer.net
 ::	www.instaviewer.net
+
 0.0.0.0	igstoryviewer.co
 ::	igstoryviewer.co
 0.0.0.0	www.igstoryviewer.co
 ::	www.igstoryviewer.co
+
 0.0.0.0	instagram-story-viewer.ph
 ::	instagram-story-viewer.ph
 0.0.0.0	www.instagram-story-viewer.ph
 ::	www.instagram-story-viewer.ph
+
 0.0.0.0	insta-stories-viewer.co
 ::	insta-stories-viewer.co
 0.0.0.0	www.insta-stories-viewer.co
 ::	www.insta-stories-viewer.co
+
 0.0.0.0	pounce.so
 ::	pounce.so
 0.0.0.0	www.pounce.so
 ::	www.pounce.so
+
 0.0.0.0	spiderfoot.tools
 ::	spiderfoot.tools
 0.0.0.0	www.spiderfoot.tools
 ::	www.spiderfoot.tools
+
 0.0.0.0	storypeek.net
 ::	storypeek.net
 0.0.0.0	www.storypeek.net
 ::	www.storypeek.net
+
 0.0.0.0	linkedradar.com
 ::	linkedradar.com
 0.0.0.0	www.linkedradar.com
 ::	www.linkedradar.com
+
 0.0.0.0	getlurk.app
 ::	getlurk.app
 0.0.0.0	www.getlurk.app
 ::	www.getlurk.app
+
 0.0.0.0	anonypeek.com
 ::	anonypeek.com
 0.0.0.0	www.anonypeek.com
 ::	www.anonypeek.com
+
 0.0.0.0	instastoryspy.io
 ::	instastoryspy.io
 0.0.0.0	www.instastoryspy.io
 ::	www.instastoryspy.io
+
 0.0.0.0	anonymousinstagramstoryviewer.com
 ::	anonymousinstagramstoryviewer.com
 0.0.0.0	www.anonymousinstagramstoryviewer.com
 ::	www.anonymousinstagramstoryviewer.com
+
 0.0.0.0	peekdapp.com
 ::	peekdapp.com
 0.0.0.0	www.peekdapp.com
 ::	www.peekdapp.com
+
 0.0.0.0	viewprivateprofiles.com
 ::	viewprivateprofiles.com
 0.0.0.0	www.viewprivateprofiles.com
 ::	www.viewprivateprofiles.com
+
 0.0.0.0	anonpeek.com
 ::	anonpeek.com
 0.0.0.0	www.anonpeek.com
 ::	www.anonpeek.com
+
 0.0.0.0	profilescout.net
 ::	profilescout.net
 0.0.0.0	www.profilescout.net
 ::	www.profilescout.net
+
 0.0.0.0	imglookup.com
 ::	imglookup.com
 0.0.0.0	www.imglookup.com
 ::	www.imglookup.com
+
 0.0.0.0	profilewebview.net
 ::	profilewebview.net
 0.0.0.0	www.profilewebview.net
 ::	www.profilewebview.net
+
 0.0.0.0	privatephotoviewer.com
 ::	privatephotoviewer.com
 0.0.0.0	www.privatephotoviewer.com
 ::	www.privatephotoviewer.com
+
 0.0.0.0	viewverio.com
 ::	viewverio.com
 0.0.0.0	www.viewverio.com
 ::	www.viewverio.com
+
 0.0.0.0	unseenprofile.com
 ::	unseenprofile.com
 0.0.0.0	www.unseenprofile.com
 ::	www.unseenprofile.com
+
 0.0.0.0	anonigview.com
 ::	anonigview.com
 0.0.0.0	www.anonigview.com
 ::	www.anonigview.com
+
 0.0.0.0	instaanon.com
 ::	instaanon.com
 0.0.0.0	www.instaanon.com
 ::	www.instaanon.com
+
 0.0.0.0	instasaved.net
 ::	instasaved.net
 0.0.0.0	www.instasaved.net
 ::	www.instasaved.net
+
 0.0.0.0	viewigstory.com
 ::	viewigstory.com
 0.0.0.0	www.viewigstory.com
 ::	www.viewigstory.com
+
 0.0.0.0	storyview.io
 ::	storyview.io
 0.0.0.0	www.storyview.io
 ::	www.storyview.io
+
 0.0.0.0	toolzu.com
 ::	toolzu.com
 0.0.0.0	www.toolzu.com
 ::	www.toolzu.com
+
 0.0.0.0	acethegram.com
 ::	acethegram.com
 0.0.0.0	www.acethegram.com
 ::	www.acethegram.com
+
 0.0.0.0	igprofileviewer.com
 ::	igprofileviewer.com
 0.0.0.0	www.igprofileviewer.com
 ::	www.igprofileviewer.com
+
 0.0.0.0	insanony.net
 ::	insanony.net
 0.0.0.0	www.insanony.net
 ::	www.insanony.net
+
 0.0.0.0	viewerstory.com
 ::	viewerstory.com
 0.0.0.0	www.viewerstory.com
 ::	www.viewerstory.com
+
 0.0.0.0	anoninsta.net
 ::	anoninsta.net
 0.0.0.0	www.anoninsta.net
 ::	www.anoninsta.net
+
 0.0.0.0	storyviewer.pro
 ::	storyviewer.pro
 0.0.0.0	www.storyviewer.pro
 ::	www.storyviewer.pro
+
 0.0.0.0	whoig.com
 ::	whoig.com
 0.0.0.0	www.whoig.com
 ::	www.whoig.com
+
 0.0.0.0	stealthgram.app
 ::	stealthgram.app
 0.0.0.0	www.stealthgram.app
 ::	www.stealthgram.app
+
 0.0.0.0	checkrecent.com
 ::	checkrecent.com
 0.0.0.0	www.checkrecent.com
 ::	www.checkrecent.com
+
 0.0.0.0	igwatcher.com
 ::	igwatcher.com
 0.0.0.0	www.igwatcher.com
