@@ -425,8 +425,10 @@
 0.0.0.0	www.vidsrcme.ru
 ::	www.vidsrcme.ru
 0.0.0.0	viduki.net
+0.0.0.0 api.viduki.net
 ::	viduki.net
 0.0.0.0	www.viduki.net
+0.0.0.0 www.api.viduki.net
 ::	www.viduki.net
 0.0.0.0	vidup.to
 ::	vidup.to
