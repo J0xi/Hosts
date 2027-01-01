@@ -393,6 +393,10 @@
 ::	vidsrc.mov
 0.0.0.0	www.vidsrc.mov
 ::	www.vidsrc.mov
+0.0.0.0	vidsrc.pk
+::	vidsrc.pk
+0.0.0.0	www.vidsrc.pk
+::	www.vidsrc.pk
 0.0.0.0	vidsrc.sh
 0.0.0.0 data.vidsrc.sh
 ::	vidsrc.sh
@@ -403,6 +407,10 @@
 ::	vidsrc.su
 0.0.0.0	www.vidsrc.su
 ::	www.vidsrc.su
+0.0.0.0	vidsrc.vip
+::	vidsrc.vip
+0.0.0.0	www.vidsrc.vip
+::	www.vidsrc.vip
 0.0.0.0	vidsrcme.ru
 ::	vidsrcme.ru
 0.0.0.0	www.vidsrcme.ru
