@@ -19,63 +19,64 @@
 # =================================================================================================================
 # E
 
-0.0.0.0	easmate.ai
-::	easmate.ai
 0.0.0.0	www.easmate.ai
+0.0.0.0	easmate.ai
 ::	www.easmate.ai
+::	easmate.ai
 
 # =================================================================================================================
 # H
 
-0.0.0.0	hotgen.ai
-::	hotgen.ai
 0.0.0.0	www.hotgen.ai
+0.0.0.0	hotgen.ai
 ::	www.hotgen.ai
+::	hotgen.ai
 
 # =================================================================================================================
 # O
 
-0.0.0.0	openai.com
-::	openai.com
 0.0.0.0	www.openai.com
+0.0.0.0	openai.com
 ::	www.openai.com
+::	openai.com
 
 # =================================================================================================================
 # P
 
-0.0.0.0	perplexity.ai
-::	perplexity.ai
 0.0.0.0	www.perplexity.ai
+0.0.0.0	perplexity.ai
 ::	www.perplexity.ai
+::	perplexity.ai
 
 # =================================================================================================================
 # S
 
-0.0.0.0	seedance2ai.io
-::	seedance2ai.io
 0.0.0.0	www.seedance2ai.io
+0.0.0.0	seedance2ai.io
 ::	www.seedance2ai.io
+::	seedance2ai.io
 
 # =================================================================================================================
 # Z
 
-0.0.0.0	zencreator.com
-::	zencreator.com
 0.0.0.0	www.zencreator.com
+0.0.0.0	zencreator.com
 ::	www.zencreator.com
-0.0.0.0	zencreator.pro
-0.0.0.0 api.zencreator.pro
-0.0.0.0 storage.zencreator.pro
-::	zencreator.pro
+::	zencreator.com
 0.0.0.0	www.zencreator.pro
 0.0.0.0 www.api.zencreator.pro
 0.0.0.0 www.storage.zencreator.pro
+0.0.0.0	zencreator.pro
+0.0.0.0 api.zencreator.pro
+0.0.0.0 storage.zencreator.pro
 ::	www.zencreator.pro
-0.0.0.0	zncr.pro
-0.0.0.0 emails.zncr.pro
-0.0.0.0 sentry.zncr.pro
-::	zncr.pro
+::	zencreator.pro
+
 0.0.0.0	www.zncr.pro
 0.0.0.0 www.emails.zncr.pro
 0.0.0.0 www.sentry.zncr.pro
+0.0.0.0	zncr.pro
+0.0.0.0 emails.zncr.pro
+0.0.0.0 sentry.zncr.pro
 ::	www.zncr.pro
+::	zncr.pro
