@@ -447,6 +447,10 @@
 ::	yapgrid.com
 0.0.0.0	www.yapgrid.com
 ::	www.yapgrid.com
+0.0.0.0	yenime.net
+::	yenime.net
+0.0.0.0	www.yenime.net
+::	www.yenime.net
 
 # =================================================================================================================
 # Z
