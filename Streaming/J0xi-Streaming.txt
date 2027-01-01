@@ -69,11 +69,3 @@
 ::	streamix.club
 0.0.0.0	www.streamix.club
 ::	www.streamix.club
-
-# =================================================================================================================
-# W
-
-0.0.0.0	wowstreamingsofast.lol
-::	wowstreamingsofast.lol
-0.0.0.0	www.wowstreamingsofast.lol
-::	www.wowstreamingsofast.lol
