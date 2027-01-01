@@ -141,28 +141,28 @@
 # =================================================================================================================
 # G
 
-0.0.0.0 ghostplayer.store
-::	ghostplayer.store
 0.0.0.0 www.ghostplayer.store
+0.0.0.0 ghostplayer.store
 ::	www.ghostplayer.store
-0.0.0.0	gizmott.com
-0.0.0.0 api.gizmott.com 
-::	gizmott.com
+::	ghostplayer.store
 0.0.0.0	www.gizmott.com
 0.0.0.0 www.api.gizmott.com
+0.0.0.0	gizmott.com
+0.0.0.0 api.gizmott.com 
 ::	www.gizmott.com
+::	gizmott.com
 
 # =================================================================================================================
 # H
 
-0.0.0.0	handmadecare.space
-0.0.0.0 nl2.handmadecare.space 
-0.0.0.0 nl3.handmadecare.space 
-::	handmadecare.space
 0.0.0.0	www.handmadecare.space
 0.0.0.0 www.nl2.handmadecare.space
 0.0.0.0 www.nl3.handmadecare.space
+0.0.0.0	handmadecare.space
+0.0.0.0 nl2.handmadecare.space 
+0.0.0.0 nl3.handmadecare.space 
 ::	www.handmadecare.space
+::	handmadecare.space
 
 # =================================================================================================================
 # J
