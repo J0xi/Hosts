@@ -7,6 +7,11 @@
 # ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
 # A
 
+0.0.0.0	anonimostory.com
+::	anonimostory.com
+0.0.0.0	www.anonimostory.com
+::	www.anonimostory.com
+
 0.0.0.0	www.anonyig.com
 0.0.0.0	anonyig.com
 ::	www.anonyig.com
@@ -17,10 +22,20 @@
 ::	anonstories.com
 ::	www.anonstories.com
 
+0.0.0.0	anonstoryviewer.app
+::	anonstoryviewer.app
+0.0.0.0	www.anonstoryviewer.app
+::	www.anonstoryviewer.app
+
 0.0.0.0	anonyig.com
 ::	anonyig.com
 0.0.0.0	www.anonyig.com
 ::	www.anonyig.com
+
+0.0.0.0	anonystory.com
+::	anonystory.com
+0.0.0.0	www.anonystory.com
+::	www.anonystory.com
 
 # =================================================================================================================
 # D
@@ -34,6 +49,14 @@
 ::	dumpor.io
 0.0.0.0	www.dumpor.io
 ::	www.dumpor.io
+
+# =================================================================================================================
+# E
+
+0.0.0.0	easyinstaview.com
+::	easyinstaview.com
+0.0.0.0	www.easyinstaview.com
+::	www.easyinstaview.com
 
 # =================================================================================================================
 # I
@@ -63,6 +86,17 @@
 0.0.0.0	www.insta-stories-viewer.com
 ::	www.insta-stories-viewer.com
 
+0.0.0.0	igstoryviewer.to
+::	igstoryviewer.to
+0.0.0.0	www.igstoryviewer.to
+::	www.igstoryviewer.to
+
+0.0.0.0	insnoop.com
+::	insnoop.com
+0.0.0.0	www.insnoop.com
+::	www.insnoop.com
+
+
 # =================================================================================================================
 # S
 
@@ -70,14 +104,6 @@
 ::	story-navigation.com
 0.0.0.0	www.story-navigation.com
 ::	www.story-navigation.com
-
-# =================================================================================================================
-# V
-
-0.0.0.0	viewsocials.com
-::	viewsocials.com
-0.0.0.0	www.viewsocials.com
-::	www.viewsocials.com
 
 0.0.0.0	storynavigation.com
 ::	storynavigation.com
@@ -87,6 +113,29 @@
 ::	storiesig.com
 0.0.0.0	www.storiesig.com
 ::	www.storiesig.com
+
+0.0.0.0	storiesig.info
+::	storiesig.info
+0.0.0.0	www.storiesig.info
+::	www.storiesig.info
+
+0.0.0.0	storiesdown.org
+::	storiesdown.org
+0.0.0.0	www.storiesdown.org
+::	www.storiesdown.org
+
+0.0.0.0	save-free.com
+::	save-free.com
+0.0.0.0	www.save-free.com
+::	www.save-free.com
+
+# =================================================================================================================
+# V
+
+0.0.0.0	viewsocials.com
+::	viewsocials.com
+0.0.0.0	www.viewsocials.com
+::	www.viewsocials.com
 
 # =================================================================================================================
 # M
@@ -107,50 +156,13 @@
 # =================================================================================================================
 # S
 
-0.0.0.0	storiesig.info
-::	storiesig.info
-0.0.0.0	www.storiesig.info
-::	www.storiesig.info
-
-0.0.0.0	storiesdown.org
-::	storiesdown.org
-0.0.0.0	www.storiesdown.org
-::	www.storiesdown.org
-
-0.0.0.0	save-free.com
-::	save-free.com
-0.0.0.0	www.save-free.com
-::	www.save-free.com
-
-0.0.0.0	insnoop.com
-::	insnoop.com
-0.0.0.0	www.insnoop.com
-::	www.insnoop.com
-
-0.0.0.0	anonystory.com
-::	anonystory.com
-0.0.0.0	www.anonystory.com
-::	www.anonystory.com
-
-0.0.0.0	igstoryviewer.to
-::	igstoryviewer.to
-0.0.0.0	www.igstoryviewer.to
-::	www.igstoryviewer.to
-
 0.0.0.0	stalkio.co
 ::	stalkio.co
 0.0.0.0	www.stalkio.co
 ::	www.stalkio.co
 
-0.0.0.0	easyinstaview.com
-::	easyinstaview.com
-0.0.0.0	www.easyinstaview.com
-::	www.easyinstaview.com
-
-0.0.0.0	anonimostory.com
-::	anonimostory.com
-0.0.0.0	www.anonimostory.com
-::	www.anonimostory.com
+# =================================================================================================================
+# V
 
 0.0.0.0	viewri.com
 ::	viewri.com
