@@ -2646,355 +2646,250 @@
 0.0.0.0	www.pornozet.com
 0.0.0.0	pornozet.com
 ::	www.pornozet.com
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-0.0.0.0	pornozilla.com
-::	pornozilla.com
 0.0.0.0	www.pornozilla.com
+0.0.0.0	pornozilla.com
 ::	www.pornozilla.com
-0.0.0.0	pornozo.com
-::	pornozo.com
+::	pornozilla.com
 0.0.0.0	www.pornozo.com
+0.0.0.0	pornozo.com
 ::	www.pornozo.com
-0.0.0.0	pornozon.com
-::	pornozon.com
+::	pornozo.com
 0.0.0.0	www.pornozon.com
+0.0.0.0	pornozon.com
 ::	www.pornozon.com
-0.0.0.0	pornozona.com
-::	pornozona.com
+::	pornozon.com
 0.0.0.0	www.pornozona.com
+0.0.0.0	pornozona.com
 ::	www.pornozona.com
-0.0.0.0	pornpan.com
-::	pornpan.com
+::	pornozona.com
 0.0.0.0	www.pornpan.com
+0.0.0.0	pornpan.com
 ::	www.pornpan.com
-0.0.0.0	pornpeek.com
-::	pornpeek.com
+::	pornpan.com
 0.0.0.0	www.pornpeek.com
+0.0.0.0	pornpeek.com
 ::	www.pornpeek.com
-0.0.0.0	pornper.com
-::	pornper.com
+::	pornpeek.com
 0.0.0.0	www.pornper.com
+0.0.0.0	pornper.com
 ::	www.pornper.com
-0.0.0.0	pornpic.com
-::	pornpic.com
+::	pornper.com
 0.0.0.0	www.pornpic.com
+0.0.0.0	pornpic.com
 ::	www.pornpic.com
-0.0.0.0	pornpics.com
-::	pornpics.com
+::	pornpic.com
 0.0.0.0	www.pornpics.com
+0.0.0.0	pornpics.com
 ::	www.pornpics.com
-0.0.0.0	pornplay.com
-::	pornplay.com
+::	pornpics.com
 0.0.0.0	www.pornplay.com
+0.0.0.0	pornplay.com
 ::	www.pornplay.com
-0.0.0.0	pornplus.com
-::	pornplus.com
+::	pornplay.com
 0.0.0.0	www.pornplus.com
+0.0.0.0	pornplus.com
 ::	www.pornplus.com
-0.0.0.0	pornpoint.com
-::	pornpoint.com
+::	pornplus.com
 0.0.0.0	www.pornpoint.com
+0.0.0.0	pornpoint.com
 ::	www.pornpoint.com
-0.0.0.0	pornprime.com
-::	pornprime.com
+::	pornpoint.com
 0.0.0.0	www.pornprime.com
+0.0.0.0	pornprime.com
 ::	www.pornprime.com
-0.0.0.0	pornpro.com
-::	pornpro.com
+::	pornprime.com
 0.0.0.0	www.pornpro.com
+0.0.0.0	pornpro.com
 ::	www.pornpro.com
-0.0.0.0	pornpuls.com
-::	pornpuls.com
+::	pornpro.com
 0.0.0.0	www.pornpuls.com
+0.0.0.0	pornpuls.com
 ::	www.pornpuls.com
-0.0.0.0	pornpure.com
-::	pornpure.com
+::	pornpuls.com
 0.0.0.0	www.pornpure.com
+0.0.0.0	pornpure.com
 ::	www.pornpure.com
-0.0.0.0	pornradar.com
-::	pornradar.com
+::	pornpure.com
 0.0.0.0	www.pornradar.com
+0.0.0.0	pornradar.com
 ::	www.pornradar.com
-0.0.0.0	pornreal.com
-::	pornreal.com
+::	pornradar.com
 0.0.0.0	www.pornreal.com
+0.0.0.0	pornreal.com
 ::	www.pornreal.com
-0.0.0.0	pornroom.com
-::	pornroom.com
+::	pornreal.com
 0.0.0.0	www.pornroom.com
+0.0.0.0	pornroom.com
 ::	www.pornroom.com
-0.0.0.0	pornros.com
-::	pornros.com
+::	pornroom.com
 0.0.0.0	www.pornros.com
+0.0.0.0	pornros.com
 ::	www.pornros.com
-0.0.0.0	pornry.com
-::	pornry.com
+::	pornros.com
 0.0.0.0	www.pornry.com
+0.0.0.0	pornry.com
 ::	www.pornry.com
-0.0.0.0	pornsea.com
-::	pornsea.com
+::	pornry.com
 0.0.0.0	www.pornsea.com
+0.0.0.0	pornsea.com
 ::	www.pornsea.com
-0.0.0.0	pornsee.com
-::	pornsee.com
+::	pornsea.com
 0.0.0.0	www.pornsee.com
+0.0.0.0	pornsee.com
 ::	www.pornsee.com
-0.0.0.0	pornsex.com
-::	pornsex.com
+::	pornsee.com
 0.0.0.0	www.pornsex.com
+0.0.0.0	pornsex.com
 ::	www.pornsex.com
-0.0.0.0	pornshow.com
-::	pornshow.com
+::	pornsex.com
 0.0.0.0	www.pornshow.com
+0.0.0.0	pornshow.com
 ::	www.pornshow.com
-0.0.0.0	pornsite.com
-::	pornsite.com
+::	pornshow.com
 0.0.0.0	www.pornsite.com
+0.0.0.0	pornsite.com
 ::	www.pornsite.com
-0.0.0.0	pornsky.com
-::	pornsky.com
+::	pornsite.com
 0.0.0.0	www.pornsky.com
+0.0.0.0	pornsky.com
 ::	www.pornsky.com
-0.0.0.0	pornsliv.com
-::	pornsliv.com
+::	pornsky.com
 0.0.0.0	www.pornsliv.com
+0.0.0.0	pornsliv.com
 ::	www.pornsliv.com
-0.0.0.0	pornsnap.com
-::	pornsnap.com
+::	pornsliv.com
 0.0.0.0	www.pornsnap.com
+0.0.0.0	pornsnap.com
 ::	www.pornsnap.com
-0.0.0.0	pornstar.com
-::	pornstar.com
+::	pornsnap.com
 0.0.0.0	www.pornstar.com
+0.0.0.0	pornstar.com
 ::	www.pornstar.com
-0.0.0.0	pornstars.com
-::	pornstars.com
+::	pornstar.com
 0.0.0.0	www.pornstars.com
+0.0.0.0	pornstars.com
 ::	www.pornstars.com
-0.0.0.0	porntrex.com
-::	porntrex.com
+::	pornstars.com
 0.0.0.0	www.porntrex.com
+0.0.0.0	porntrex.com
 ::	www.porntrex.com
-0.0.0.0	porntube.com
-::	porntube.com
+::	porntrex.com
 0.0.0.0	www.porntube.com
+0.0.0.0	porntube.com
 ::	www.porntube.com
-0.0.0.0	pornv.com
-::	pornv.com
+::	porntube.com
 0.0.0.0	www.pornv.com
+0.0.0.0	pornv.com
 ::	www.pornv.com
-0.0.0.0	pornva.com
-::	pornva.com
+::	pornv.com
 0.0.0.0	www.pornva.com
+0.0.0.0	pornva.com
 ::	www.pornva.com
-0.0.0.0	pornvideo.com
-::	pornvideo.com
+::	pornva.com
 0.0.0.0	www.pornvideo.com
+0.0.0.0	pornvideo.com
 ::	www.pornvideo.com
-0.0.0.0	pornvideos.com
-::	pornvideos.com
+::	pornvideo.com
 0.0.0.0	www.pornvideos.com
+0.0.0.0	pornvideos.com
 ::	www.pornvideos.com
-0.0.0.0	pornvip.com
-::	pornvip.com
+::	pornvideos.com
 0.0.0.0	www.pornvip.com
+0.0.0.0	pornvip.com
 ::	www.pornvip.com
-0.0.0.0	pornvox.com
-::	pornvox.com
+::	pornvip.com
 0.0.0.0	www.pornvox.com
+0.0.0.0	pornvox.com
 ::	www.pornvox.com
-0.0.0.0	pornw.com
-::	pornw.com
+::	pornvox.com
 0.0.0.0	www.pornw.com
+0.0.0.0	pornw.com
 ::	www.pornw.com
-0.0.0.0	pornweb.com
-::	pornweb.com
+::	pornw.com
 0.0.0.0	www.pornweb.com
+0.0.0.0	pornweb.com
 ::	www.pornweb.com
-0.0.0.0	pornwin.com
-::	pornwin.com
+::	pornweb.com
 0.0.0.0	www.pornwin.com
+0.0.0.0	pornwin.com
 ::	www.pornwin.com
-0.0.0.0	pornwise.com
-::	pornwise.com
+::	pornwin.com
 0.0.0.0	www.pornwise.com
+0.0.0.0	pornwise.com
 ::	www.pornwise.com
-0.0.0.0	pornworld.com
-::	pornworld.com
+::	pornwise.com
 0.0.0.0	www.pornworld.com
+0.0.0.0	pornworld.com
 ::	www.pornworld.com
-0.0.0.0	pornx.com
-::	pornx.com
+::	pornworld.com
 0.0.0.0	www.pornx.com
+0.0.0.0	pornx.com
 ::	www.pornx.com
-0.0.0.0	pornxl.com
-::	pornxl.com
+::	pornx.com
 0.0.0.0	www.pornxl.com
+0.0.0.0	pornxl.com
 ::	www.pornxl.com
-0.0.0.0	pornxx.com
-::	pornxx.com
+::	pornxl.com
 0.0.0.0	www.pornxx.com
+0.0.0.0	pornxx.com
 ::	www.pornxx.com
-0.0.0.0	porny.com
-::	porny.com
+::	pornxx.com
 0.0.0.0	www.porny.com
+0.0.0.0	porny.com
 ::	www.porny.com
-0.0.0.0	pornyeb.com
-::	pornyeb.com
+::	porny.com
 0.0.0.0	www.pornyeb.com
+0.0.0.0	pornyeb.com
 ::	www.pornyeb.com
-0.0.0.0	pornyou.com
-::	pornyou.com
+::	pornyeb.com
 0.0.0.0	www.pornyou.com
+0.0.0.0	pornyou.com
 ::	www.pornyou.com
-0.0.0.0	pornza.com
-::	pornza.com
+::	pornyou.com
 0.0.0.0	www.pornza.com
+0.0.0.0	pornza.com
 ::	www.pornza.com
-0.0.0.0	pornzog.com
-::	pornzog.com
+::	pornza.com
 0.0.0.0	www.pornzog.com
+0.0.0.0	pornzog.com
 ::	www.pornzog.com
-0.0.0.0	pornzone.com
-::	pornzone.com
+::	pornzog.com
 0.0.0.0	www.pornzone.com
+0.0.0.0	pornzone.com
 ::	www.pornzone.com
-0.0.0.0	premiumpornhub.com
-::	premiumpornhub.com
+::	pornzone.com
 0.0.0.0	www.premiumpornhub.com
+0.0.0.0	premiumpornhub.com
 ::	www.premiumpornhub.com
-0.0.0.0	private.com
-::	private.com
+::	premiumpornhub.com
 0.0.0.0	www.private.com
+0.0.0.0	private.com
 ::	www.private.com
-0.0.0.0	prohentai.com
-::	prohentai.com
+::	private.com
 0.0.0.0	www.prohentai.com
+0.0.0.0	prohentai.com
 ::	www.prohentai.com
-0.0.0.0	propper.com
-::	propper.com
+::	prohentai.com
 0.0.0.0	www.propper.com
+0.0.0.0	propper.com
 ::	www.propper.com
-0.0.0.0	puremature.com
-::	puremature.com
+::	propper.com
 0.0.0.0	www.puremature.com
+0.0.0.0	puremature.com
 ::	www.puremature.com
-0.0.0.0	pureporn.com
-::	pureporn.com
+::	puremature.com
 0.0.0.0	www.pureporn.com
+0.0.0.0	pureporn.com
 ::	www.pureporn.com
-0.0.0.0	pussy.com
-::	pussy.com
+::	pureporn.com
 0.0.0.0	www.pussy.com
+0.0.0.0	pussy.com
 ::	www.pussy.com
-0.0.0.0	pussytube.com
-::	pussytube.com
+::	pussy.com
 0.0.0.0	www.pussytube.com
+0.0.0.0	pussytube.com
 ::	www.pussytube.com
+::	pussytube.com
 
 # =================================================================================================================
 # Q
