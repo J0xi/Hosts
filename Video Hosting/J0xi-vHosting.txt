@@ -47,6 +47,10 @@
 ::	b-cdn.net
 0.0.0.0	www.b-cdn.net
 ::	www.b-cdn.net
+0.0.0.0	bingeapi.st
+::	bingeapi.st
+0.0.0.0	www.bingeapi.st
+::	www.bingeapi.st
 0.0.0.0	boostrapcdn.com
 ::	boostrapcdn.com
 0.0.0.0	www.boostrapcdn.com
@@ -97,6 +101,7 @@
 # =================================================================================================================
 # E
 
+
 0.0.0.0	embdmstrplayer.com
 ::	embdmstrplayer.com
 0.0.0.0	www.embdmstrplayer.com
@@ -109,6 +114,10 @@
 ::	embedmaster.link
 0.0.0.0	www.embedmaster.link
 ::	www.embedmaster.link
+0.0.0.0	embedwave.cc
+::	embedwave.cc
+0.0.0.0	www.embedwave.cc
+::	www.embedwave.cc
 
 # =================================================================================================================
 # F
@@ -415,6 +424,10 @@
 ::	vidsrcme.ru
 0.0.0.0	www.vidsrcme.ru
 ::	www.vidsrcme.ru
+0.0.0.0	viduki.net
+::	viduki.net
+0.0.0.0	www.viduki.net
+::	www.viduki.net
 0.0.0.0	vidup.to
 ::	vidup.to
 0.0.0.0	www.vidup.to
