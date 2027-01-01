@@ -93,50 +93,50 @@
 # =================================================================================================================
 # D
 
-0.0.0.0	dlftv.org
-::	dlftv.org
 0.0.0.0	www.dlftv.org
+0.0.0.0	dlftv.org
 ::	www.dlftv.org
-0.0.0.0	doodcdn.io
-::	doodcdn.io
+::	dlftv.org
 0.0.0.0	www.doodcdn.io
+0.0.0.0	doodcdn.io
 ::	www.doodcdn.io
+::	doodcdn.io
 
 # =================================================================================================================
 # E
 
-0.0.0.0	embdmstrplayer.com
-::	embdmstrplayer.com
 0.0.0.0	www.embdmstrplayer.com
+0.0.0.0	embdmstrplayer.com
 ::	www.embdmstrplayer.com
-0.0.0.0	embedbandit.com
-::	embedbandit.com
+::	embdmstrplayer.com
 0.0.0.0	www.embedbandit.com
+0.0.0.0	embedbandit.com
 ::	www.embedbandit.com
-0.0.0.0	embedmaster.link
-::	embedmaster.link
+::	embedbandit.com
 0.0.0.0	www.embedmaster.link
+0.0.0.0	embedmaster.link
 ::	www.embedmaster.link
-0.0.0.0	embedwave.cc
-::	embedwave.cc
+::	embedmaster.link
 0.0.0.0	www.embedwave.cc
+0.0.0.0	embedwave.cc
 ::	www.embedwave.cc
-0.0.0.0 enacdn.net
-::	enacdn.net
+::	embedwave.cc
 0.0.0.0	www.enacdn.net
+0.0.0.0	enacdn.net
 ::	www.enacdn.net
+::	enacdn.net
 
 # =================================================================================================================
 # F
 
-0.0.0.0	flikhub.net
-::	flikhub.net
 0.0.0.0	www.flikhub.net
+0.0.0.0	flikhub.net
 ::	www.flikhub.net
-0.0.0.0	frembed.blog
-::	frembed.blog
+::	flikhub.net
 0.0.0.0	www.frembed.blog
+0.0.0.0	frembed.blog
 ::	www.frembed.blog
+::	frembed.blog
 
 # =================================================================================================================
 # G
