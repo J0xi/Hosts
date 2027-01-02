@@ -12,11 +12,13 @@ https://www.togglehosts.com/en/tools/block-websites-hosts-file-generator
 | AI    |  https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-AI.txt     |
 | Ads   |  https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Ads.txt    | 
 | Adult |  https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Adult.txt  |
+| Alcohol |                                                                             |
 | Browsers | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Browsers.txt |
 | Chat | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Chat.txt |
 | Commerce | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Commerce.txt |
 | Dating | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Dating.txt   |
 | Downloads | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Downloads.txt |
+| Firearms |                                                                                  |
 | Gambling | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Gambling.txt  |
 | Gaming  | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Gaming.txt  |
 | News | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-News.txt    |
