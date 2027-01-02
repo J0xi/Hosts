@@ -5,8 +5,7 @@
 # Raw: https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/Social%20Media/J0xi-Social%20Media.txt
 # Sources: J0xi & HOTS Built-In
 # ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
-# FACEBOOK
-# Sources: HOTS Built-In
+# F
 
 0-edge-chat.facebook.com 
 0.beta.facebook.com 
@@ -793,9 +792,8 @@ zh-cn.facebook.com
 zh-hk.facebook.com 
 zh-tw.facebook.com 
 
-================================================================================
-# === INSTAGRAM === 
-# Sources: HOTS Built-In
+# =================================================================================================================
+# I
 
 about.instagram.com 
 api.instagram.com 
@@ -1040,9 +1038,8 @@ z-p42-scontent-yyz1-1.cdninstagram.com
 z-p42-scontent.cdninstagram.com 
 z-p42-static.cdninstagram.com 
 
-=========================================================
-# === REDDIT ===
-# Sources: HOTS Bult-In
+# =================================================================================================================
+# R
 
 a.thumbs.redditmedia.com 
 about.reddit.com 
@@ -1125,9 +1122,8 @@ www.redditinc.com
 www.redditmedia.com 
 www.redditstatic.com 
 
-=========================================================
-# === SNAPCHAT ===
-# Sources: J0xi & HOTS Built-In
+# =================================================================================================================
+# S
 
 accounts.snapchat.com 
 api-kit.snapchat.com 
@@ -1188,9 +1184,8 @@ web.snapchat.com
 webattachments.snapchat.com 
 www.snapchat.com 
 
-=========================================================
-# === TIKTOK == 
-# Sources: HOTS Built-In
+# =================================================================================================================
+# T
 
 abtest-sg-tiktok.byteoversea.com 
 abtest-va-tiktok.byteoversea.com 
@@ -1318,9 +1313,6 @@ xlog-va.tiktokv.com
 xlog.tiktokv.com 
 xlog.tiktokv.com.edgesuite.net 
 
-=========================================================
-# === TWITTER === 
-# Sources: HOTS Built-In
 
 0.twitter.com 
 2010.twitter.com 
