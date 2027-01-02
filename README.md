@@ -7,6 +7,6 @@
 
 | Category | Raw URL  |
 |----------|----------|
-|    AI    |                                                                    |
-|    Ads   |                                                                    |
+|    AI    |  https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-AI.txt |
+|    Ads   |                                                                           |
 
