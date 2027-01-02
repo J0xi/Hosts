@@ -4,3 +4,6 @@
 - Used by SwitchHosts as an added layer of network protection.
 
 > ToggleHosts's Website Blocker Generator: https://www.togglehosts.com/en/tools/block-websites-hosts-file-generator
+
+
+| CATEGORY | Raw File |
