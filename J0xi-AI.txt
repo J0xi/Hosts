@@ -71,7 +71,6 @@
 0.0.0.0 storage.zencreator.pro
 ::	www.zencreator.pro
 ::	zencreator.pro
-
 0.0.0.0	www.zncr.pro
 0.0.0.0 www.emails.zncr.pro
 0.0.0.0 www.sentry.zncr.pro
