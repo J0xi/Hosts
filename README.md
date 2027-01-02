@@ -15,3 +15,15 @@
 | Commerce |                                                                            |
 | Dating   |                                                                            |
 | Downloads |                                                                           |
+| Gambling  |                                                                           |
+| Gaming    |                                                                           |
+| News      |                                                                           |
+| Piracy    |                                                                           |
+| Social Media |                                                                        |
+| Social Media Proxies |                                                                |
+| Sports               |                                                                |
+| Streaming            |                                                                |
+| Tabloids             |                                                                |
+| VPNs                 |                                                                |
+| Search Engines       |                                                                |
+| Video Hosting        |                                                                |
