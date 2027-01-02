@@ -11,4 +11,7 @@
 | Ads   |  https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Ads.txt    | 
 | Adult |  https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Adult.txt  |
 | Browsers | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Browsers.txt |
-| Chat     | 
+| Chat     | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Chat.txt |
+| Commerce |                                                                            |
+| Dating   |                                                                            |
+| Downloads |                                                                           |
