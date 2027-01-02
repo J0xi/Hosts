@@ -21,6 +21,7 @@ https://www.togglehosts.com/en/tools/block-websites-hosts-file-generator
 | Gaming    | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Gaming.txt  |
 | News      |                                                                           |
 | Piracy    |                                                                           |
+| Religion  |                                                                           |
 | Social Media |                                                                        |
 | Social Media Proxies |                                                                |
 | Sports               |                                                                |
