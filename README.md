@@ -10,5 +10,5 @@
 | AI    |  https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-AI.txt     |
 | Ads   |  https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Ads.txt    | 
 | Adult |  https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Adult.txt  |
-| Browsers |                                                                            |
-
+| Browsers | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Browsers.txt |
+| Chat     | 
