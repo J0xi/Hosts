@@ -20,8 +20,8 @@ https://www.togglehosts.com/en/tools/block-websites-hosts-file-generator
 | Gambling  | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Gambling.txt  |
 | Gaming    | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Gaming.txt  |
 | News      | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-News.txt    |
-| Piracy    |  https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Piracy.txt |
-| Religion  |                                                                           |
+| Piracy    | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Piracy.txt |
+| Religion  | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Religion.txt |                                                          
 | Search Engines | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Search%20Engines.txt |
 | Social Media |                                                                        |
 | Social Media Proxies |                                                                |
