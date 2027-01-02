@@ -22,11 +22,11 @@ https://www.togglehosts.com/en/tools/block-websites-hosts-file-generator
 | News      |                                                                           |
 | Piracy    |                                                                           |
 | Religion  |                                                                           |
+| Search Engines       |                                                                |
 | Social Media |                                                                        |
 | Social Media Proxies |                                                                |
 | Sports               |                                                                |
 | Streaming            |                                                                |
 | Tabloids             |                                                                |
 | VPNs                 |                                                                |
-| Search Engines       |                                                                |
 | Video Hosting        |                                                                |
