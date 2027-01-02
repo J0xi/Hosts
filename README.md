@@ -13,20 +13,20 @@ https://www.togglehosts.com/en/tools/block-websites-hosts-file-generator
 | Ads   |  https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Ads.txt    | 
 | Adult |  https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Adult.txt  |
 | Browsers | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Browsers.txt |
-| Chat     | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Chat.txt |
+| Chat | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Chat.txt |
 | Commerce | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Commerce.txt |
-| Dating   | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Dating.txt   |
+| Dating | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Dating.txt   |
 | Downloads | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Downloads.txt |
-| Gambling  | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Gambling.txt  |
-| Gaming    | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Gaming.txt  |
-| News      | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-News.txt    |
-| Piracy    | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Piracy.txt |
-| Religion  | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Religion.txt |                                                          
+| Gambling | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Gambling.txt  |
+| Gaming  | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Gaming.txt  |
+| News | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-News.txt    |
+| Piracy | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Piracy.txt |
+| Religion | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Religion.txt |                                                          
 | Search Engines | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Search%20Engines.txt |
 | Social Media | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Social%20Media.txt |
 | Social Media Proxies | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Social%20Media%20Proxies.txt |
 | Sports | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Sports.txt |
 | Streaming | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Streaming.txt |
-| Tabloids |                                                                |
-| VPNs                 |                                                                |
-| Video Hosting        |                                                                |
+| Tabloids | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Tabloids.txt |
+| VPNs |                                                                |
+| Video Hosting |                                                                |
