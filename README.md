@@ -29,5 +29,5 @@ https://www.togglehosts.com/en/tools/block-websites-hosts-file-generator
 | Streaming | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Streaming.txt |
 | Tabloids | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Tabloids.txt |
 | Trivia | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Tabloids.txt  |
-| VPNs |                                                                |
+| VPNs | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-VPNs.txt |
 | Video Hosting |                                                                |
