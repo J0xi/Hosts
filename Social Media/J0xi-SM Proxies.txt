@@ -52,6 +52,11 @@
 0.0.0.0	www.anonimstory.com
 ::	www.anonimstory.com
 
+0.0.0.0	accountviewer.org
+::	accountviewer.org
+0.0.0.0	www.accountviewer.org
+::	www.accountviewer.org
+
 # =================================================================================================================
 # D
 
@@ -59,7 +64,6 @@
 ::	dolphinradar.com
 0.0.0.0	www.dolphinradar.com
 ::	www.dolphinradar.com
-
 0.0.0.0	dumpor.io
 ::	dumpor.io
 0.0.0.0	www.dumpor.io
@@ -80,6 +84,12 @@
 ::	familyorbit.com
 0.0.0.0	www.familyorbit.com
 ::	www.familyorbit.com
+
+0.0.0.0	fastdl.app
+::	fastdl.app
+0.0.0.0	www.fastdl.app
+::	www.fastdl.app
+
 
 # =================================================================================================================
 # G
@@ -197,46 +207,10 @@
 0.0.0.0	www.iganony.net
 ::	www.iganony.net
 
-
-# =================================================================================================================
-# S
-
-0.0.0.0	story-navigation.com
-::	story-navigation.com
-0.0.0.0	www.story-navigation.com
-::	www.story-navigation.com
-
-0.0.0.0	storynavigation.com
-::	storynavigation.com
-0.0.0.0	www.storynavigation.com
-::	www.storynavigation.com
-0.0.0.0	storiesig.com
-::	storiesig.com
-0.0.0.0	www.storiesig.com
-::	www.storiesig.com
-
-0.0.0.0	storiesig.info
-::	storiesig.info
-0.0.0.0	www.storiesig.info
-::	www.storiesig.info
-
-0.0.0.0	storiesdown.org
-::	storiesdown.org
-0.0.0.0	www.storiesdown.org
-::	www.storiesdown.org
-
-0.0.0.0	save-free.com
-::	save-free.com
-0.0.0.0	www.save-free.com
-::	www.save-free.com
-
-# =================================================================================================================
-# V
-
-0.0.0.0	viewsocials.com
-::	viewsocials.com
-0.0.0.0	www.viewsocials.com
-::	www.viewsocials.com
+0.0.0.0	igdetective.com
+::	igdetective.com
+0.0.0.0	www.igdetective.com
+::	www.igdetective.com
 
 # =================================================================================================================
 # M
@@ -268,6 +242,11 @@
 ::	pvstory.com
 0.0.0.0	www.pvstory.com
 ::	www.pvstory.com
+
+0.0.0.0	peekviewer.com
+::	peekviewer.com
+0.0.0.0	www.peekviewer.com
+::	www.peekviewer.com
 
 # =================================================================================================================
 # S
@@ -310,6 +289,34 @@
 0.0.0.0	www.snapgram.io
 ::	www.snapgram.io
 
+0.0.0.0	story-navigation.com
+::	story-navigation.com
+0.0.0.0	www.story-navigation.com
+::	www.story-navigation.com
+
+0.0.0.0	storynavigation.com
+::	storynavigation.com
+0.0.0.0	www.storynavigation.com
+::	www.storynavigation.com
+0.0.0.0	storiesig.com
+::	storiesig.com
+0.0.0.0	www.storiesig.com
+::	www.storiesig.com
+
+0.0.0.0	storiesig.info
+::	storiesig.info
+0.0.0.0	www.storiesig.info
+::	www.storiesig.info
+
+0.0.0.0	storiesdown.org
+::	storiesdown.org
+0.0.0.0	www.storiesdown.org
+::	www.storiesdown.org
+
+0.0.0.0	save-free.com
+::	save-free.com
+0.0.0.0	www.save-free.com
+::	www.save-free.com
 
 # =================================================================================================================
 # U
@@ -322,6 +329,10 @@
 ::	unfollowerstrack.com
 0.0.0.0	www.unfollowerstrack.com
 ::	www.unfollowerstrack.com
+0.0.0.0	upgrow.com
+::	upgrow.com
+0.0.0.0	www.upgrow.com
+::	www.upgrow.com
 
 # =================================================================================================================
 # V
@@ -330,42 +341,21 @@
 ::	viewri.com
 0.0.0.0	www.viewri.com
 ::	www.viewri.com
-
-
-0.0.0.0	igdetective.com
-::	igdetective.com
-0.0.0.0	www.igdetective.com
-::	www.igdetective.com
-
-0.0.0.0	peekviewer.com
-::	peekviewer.com
-0.0.0.0	www.peekviewer.com
-::	www.peekviewer.com
-
-0.0.0.0	fastdl.app
-::	fastdl.app
-0.0.0.0	www.fastdl.app
-::	www.fastdl.app
-
-0.0.0.0	upgrow.com
-::	upgrow.com
-0.0.0.0	www.upgrow.com
-::	www.upgrow.com
-
 0.0.0.0	views4you.com
 ::	views4you.com
 0.0.0.0	www.views4you.com
 ::	www.views4you.com
+0.0.0.0	viewsocials.com
+::	viewsocials.com
+0.0.0.0	www.viewsocials.com
+::	www.viewsocials.com
+
+
 
 0.0.0.0	klupt.io
 ::	klupt.io
 0.0.0.0	www.klupt.io
 ::	www.klupt.io
-
-0.0.0.0	accountviewer.org
-::	accountviewer.org
-0.0.0.0	www.accountviewer.org
-::	www.accountviewer.org
 
 0.0.0.0	profilelookup.in
 ::	profilelookup.in
@@ -636,19 +626,21 @@
 ::	acethegram.com
 0.0.0.0	www.acethegram.com
 ::	www.acethegram.com
+
 0.0.0.0	anonigview.com
 ::	anonigview.com
 0.0.0.0	www.anonigview.com
 ::	www.anonigview.com
+
 0.0.0.0	anoninsta.net
 ::	anoninsta.net
 0.0.0.0	www.anoninsta.net
 ::	www.anoninsta.net
+
 0.0.0.0	anonpeek.com
 ::	anonpeek.com
 0.0.0.0	www.anonpeek.com
 ::	www.anonpeek.com
-
 
 0.0.0.0	igprofileviewer.com
 ::	igprofileviewer.com
@@ -677,16 +669,10 @@
 0.0.0.0	www.toolzu.com
 ::	www.toolzu.com
 
-
-
-
-
-
 0.0.0.0	viewerstory.com
 ::	viewerstory.com
 0.0.0.0	www.viewerstory.com
 ::	www.viewerstory.com
-
 
 0.0.0.0	storyviewer.pro
 ::	storyviewer.pro
@@ -712,114 +698,142 @@
 ::	igwatcher.com
 0.0.0.0	www.igwatcher.com
 ::	www.igwatcher.com
+
 0.0.0.0	storylyig.com
 ::	storylyig.com
 0.0.0.0	www.storylyig.com
 ::	www.storylyig.com
+
 0.0.0.0	storiig.com
 ::	storiig.com
 0.0.0.0	www.storiig.com
 ::	www.storiig.com
+
 0.0.0.0	instapeep.com
 ::	instapeep.com
 0.0.0.0	www.instapeep.com
 ::	www.instapeep.com
+
 0.0.0.0	protonviewer.com
 ::	protonviewer.com
 0.0.0.0	www.protonviewer.com
 ::	www.protonviewer.com
+
 0.0.0.0	anonymous-viewer.com
 ::	anonymous-viewer.com
 0.0.0.0	www.anonymous-viewer.com
 ::	www.anonymous-viewer.com
+
 0.0.0.0	dolphinviewer.net
 ::	dolphinviewer.net
 0.0.0.0	www.dolphinviewer.net
 ::	www.dolphinviewer.net
+
 0.0.0.0	inviziogram.com
 ::	inviziogram.com
 0.0.0.0	www.inviziogram.com
 ::	www.inviziogram.com
+
 0.0.0.0	braveviewer.com
 ::	braveviewer.com
 0.0.0.0	www.braveviewer.com
 ::	www.braveviewer.com
+
 0.0.0.0	getinstaview.com
 ::	getinstaview.com
 0.0.0.0	www.getinstaview.com
 ::	www.getinstaview.com
+
 0.0.0.0	spybroski.com
 ::	spybroski.com
 0.0.0.0	www.spybroski.com
 ::	www.spybroski.com
+
 0.0.0.0	slidesigma.com
 ::	slidesigma.com
 0.0.0.0	www.slidesigma.com
 ::	www.slidesigma.com
+
 0.0.0.0	instadp.com
 ::	instadp.com
 0.0.0.0	www.instadp.com
 ::	www.instadp.com
+
 0.0.0.0	pictame.com
 ::	pictame.com
 0.0.0.0	www.pictame.com
 ::	www.pictame.com
+
 0.0.0.0	igreveal.com
 ::	igreveal.com
 0.0.0.0	www.igreveal.com
 ::	www.igreveal.com
+
 0.0.0.0	igviewr.com
 ::	igviewr.com
 0.0.0.0	www.igviewr.com
 ::	www.igviewr.com
+
 0.0.0.0	instapv.ai
 ::	instapv.ai
 0.0.0.0	www.instapv.ai
 ::	www.instapv.ai
+
 0.0.0.0	ghostviewer.app
 ::	ghostviewer.app
 0.0.0.0	www.ghostviewer.app
 ::	www.ghostviewer.app
+
 0.0.0.0	instanavigation.io
 ::	instanavigation.io
 0.0.0.0	www.instanavigation.io
 ::	www.instanavigation.io
+
 0.0.0.0	igviewer.io
 ::	igviewer.io
 0.0.0.0	www.igviewer.io
 ::	www.igviewer.io
+
 0.0.0.0	privpeek.com
 ::	privpeek.com
 0.0.0.0	www.privpeek.com
 ::	www.privpeek.com
+
 0.0.0.0	pikory.com
 ::	pikory.com
 0.0.0.0	www.pikory.com
 ::	www.pikory.com
+
 0.0.0.0	instapv.io
 ::	instapv.io
 0.0.0.0	www.instapv.io
 ::	www.instapv.io
+
 0.0.0.0	ins.ninja
 ::	ins.ninja
 0.0.0.0	www.ins.ninja
 ::	www.ins.ninja
+
 0.0.0.0	flufi.me
 ::	flufi.me
 0.0.0.0	www.flufi.me
 ::	www.flufi.me
+
 0.0.0.0	instapv.org
 ::	instapv.org
 0.0.0.0	www.instapv.org
 ::	www.instapv.org
+
 0.0.0.0	igtrackr.com
 ::	igtrackr.com
 0.0.0.0	www.igtrackr.com
 ::	www.igtrackr.com
+
 0.0.0.0	igrecent.com
 ::	igrecent.com
 0.0.0.0	www.igrecent.com
 ::	www.igrecent.com
+
 0.0.0.0	storiesfly.com
 ::	storiesfly.com
 0.0.0.0	www.storiesfly.com
@@ -1480,202 +1494,252 @@
 ::	storiesigviewer.com
 0.0.0.0	www.storiesigviewer.com
 ::	www.storiesigviewer.com
+
 0.0.0.0	ifollowtracker.com
 ::	ifollowtracker.com
 0.0.0.0	www.ifollowtracker.com
 ::	www.ifollowtracker.com
+
 0.0.0.0	tikt.io
 ::	tikt.io
 0.0.0.0	www.tikt.io
 ::	www.tikt.io
+
 0.0.0.0	snoopinsta.com
 ::	snoopinsta.com
 0.0.0.0	www.snoopinsta.com
 ::	www.snoopinsta.com
+
 0.0.0.0	mediaviewr.com
 ::	mediaviewr.com
 0.0.0.0	www.mediaviewr.com
 ::	www.mediaviewr.com
+
 0.0.0.0	ig-exporter.com
 ::	ig-exporter.com
 0.0.0.0	www.ig-exporter.com
 ::	www.ig-exporter.com
+
 0.0.0.0	whofollow.app
 ::	whofollow.app
 0.0.0.0	www.whofollow.app
 ::	www.whofollow.app
+
 0.0.0.0	anon-view.ru
 ::	anon-view.ru
 0.0.0.0	www.anon-view.ru
 ::	www.anon-view.ru
+
 0.0.0.0	igstoryviewer.com
 ::	igstoryviewer.com
 0.0.0.0	www.igstoryviewer.com
 ::	www.igstoryviewer.com
+
 0.0.0.0	instracker.io
 ::	instracker.io
 0.0.0.0	www.instracker.io
 ::	www.instracker.io
+
 0.0.0.0	gramsnap.co.uk
 ::	gramsnap.co.uk
 0.0.0.0	www.gramsnap.co.uk
 ::	www.gramsnap.co.uk
+
 0.0.0.0	ssstik.io
 ::	ssstik.io
 0.0.0.0	www.ssstik.io
 ::	www.ssstik.io
+
 0.0.0.0	iganont.com
 ::	iganont.com
 0.0.0.0	www.iganont.com
 ::	www.iganont.com
+
 0.0.0.0	picuki.website
 ::	picuki.website
 0.0.0.0	www.picuki.website
 ::	www.picuki.website
+
 0.0.0.0	ultrathumbnail.com
 ::	ultrathumbnail.com
 0.0.0.0	www.ultrathumbnail.com
 ::	www.ultrathumbnail.com
+
 0.0.0.0	swifdoo.com
 ::	swifdoo.com
 0.0.0.0	www.swifdoo.com
 ::	www.swifdoo.com
+
 0.0.0.0	igpview.com
 ::	igpview.com
 0.0.0.0	www.igpview.com
 ::	www.igpview.com
+
 0.0.0.0	exporttok.com
 ::	exporttok.com
 0.0.0.0	www.exporttok.com
 ::	www.exporttok.com
+
 0.0.0.0	anonimogram.com
 ::	anonimogram.com
 0.0.0.0	www.anonimogram.com
 ::	www.anonimogram.com
+
 0.0.0.0	anonywatch.com
 ::	anonywatch.com
 0.0.0.0	www.anonywatch.com
 ::	www.anonywatch.com
+
 0.0.0.0	viewifi.com
 ::	viewifi.com
 0.0.0.0	www.viewifi.com
 ::	www.viewifi.com
+
 0.0.0.0	greatfon.net
 ::	greatfon.net
 0.0.0.0	www.greatfon.net
 ::	www.greatfon.net
+
 0.0.0.0	anony.co.uk
 ::	anony.co.uk
 0.0.0.0	www.anony.co.uk
 ::	www.anony.co.uk
+
 0.0.0.0	ig-profile.com
 ::	ig-profile.com
 0.0.0.0	www.ig-profile.com
 ::	www.ig-profile.com
+
 0.0.0.0	storyviewer.io
 ::	storyviewer.io
 0.0.0.0	www.storyviewer.io
 ::	www.storyviewer.io
+
 0.0.0.0	sneakstory.com
 ::	sneakstory.com
 0.0.0.0	www.sneakstory.com
 ::	www.sneakstory.com
+
 0.0.0.0	profilepicturepreview.com
 ::	profilepicturepreview.com
 0.0.0.0	www.profilepicturepreview.com
 ::	www.profilepicturepreview.com
+
 0.0.0.0	gramlook.com
 ::	gramlook.com
 0.0.0.0	www.gramlook.com
 ::	www.gramlook.com
+
 0.0.0.0	8anon.com
 ::	8anon.com
 0.0.0.0	www.8anon.com
 ::	www.8anon.com
+
 0.0.0.0	anonpeek.io
 ::	anonpeek.io
 0.0.0.0	www.anonpeek.io
 ::	www.anonpeek.io
+
 0.0.0.0	viewjo.com
 ::	viewjo.com
 0.0.0.0	www.viewjo.com
 ::	www.viewjo.com
+
 0.0.0.0	stealthgram.info
 ::	stealthgram.info
 0.0.0.0	www.stealthgram.info
 ::	www.stealthgram.info
+
 0.0.0.0	viralyft.com
 ::	viralyft.com
 0.0.0.0	www.viralyft.com
 ::	www.viralyft.com
+
 0.0.0.0	igstory.org
 ::	igstory.org
 0.0.0.0	www.igstory.org
 ::	www.igstory.org
+
 0.0.0.0	storybox.io
 ::	storybox.io
 0.0.0.0	www.storybox.io
 ::	www.storybox.io
+
 0.0.0.0	anony-ig.com
 ::	anony-ig.com
 0.0.0.0	www.anony-ig.com
 ::	www.anony-ig.com
+
 0.0.0.0	insta-stories-viewer.org
 ::	insta-stories-viewer.org
 0.0.0.0	www.insta-stories-viewer.org
 ::	www.insta-stories-viewer.org
+
 0.0.0.0	iganony.org
 ::	iganony.org
 0.0.0.0	www.iganony.org
 ::	www.iganony.org
+
 0.0.0.0	bridgly.app
 ::	bridgly.app
 0.0.0.0	www.bridgly.app
 ::	www.bridgly.app
+
 0.0.0.0	iganony.cc
 ::	iganony.cc
 0.0.0.0	www.iganony.cc
 ::	www.iganony.cc
+
 0.0.0.0	methodmi.com
 ::	methodmi.com
 0.0.0.0	www.methodmi.com
 ::	www.methodmi.com
+
 0.0.0.0	jabbalab.de
 ::	jabbalab.de
 0.0.0.0	www.jabbalab.de
 ::	www.jabbalab.de
+
 0.0.0.0	webstagram.org
 ::	webstagram.org
 0.0.0.0	www.webstagram.org
 ::	www.webstagram.org
+
 0.0.0.0	storiesigapp.com
 ::	storiesigapp.com
 0.0.0.0	www.storiesigapp.com
 ::	www.storiesigapp.com
+
 0.0.0.0	instastoryviewers.com
 ::	instastoryviewers.com
 0.0.0.0	www.instastoryviewers.com
 ::	www.instastoryviewers.com
+
 0.0.0.0	megastory.online
 ::	megastory.online
 0.0.0.0	www.megastory.online
 ::	www.megastory.online
+
 0.0.0.0	storiesinsta.com
 ::	storiesinsta.com
 0.0.0.0	www.storiesinsta.com
 ::	www.storiesinsta.com
+
 0.0.0.0	postigly.com
 ::	postigly.com
 0.0.0.0	www.postigly.com
 ::	www.postigly.com
+
 0.0.0.0	goonview.co
 ::	goonview.co
 0.0.0.0	www.goonview.co
 ::	www.goonview.co
+
 0.0.0.0	pvgram.com
 ::	pvgram.com
 0.0.0.0	www.pvgram.com
 ::	www.pvgram.com
+
 0.0.0.0	inum.com
 ::	inum.com
 0.0.0.0	www.inum.com
@@ -1685,6 +1749,7 @@
 ::	instastories.io
 0.0.0.0	www.instastories.io
 ::	www.instastories.io
+
 0.0.0.0	reelsvideo.io
 ::	reelsvideo.io
 0.0.0.0	www.reelsvideo.io
