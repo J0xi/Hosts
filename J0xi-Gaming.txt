@@ -5,31 +5,40 @@
 # Raw:  https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Gaming.txt
 # Sources: J0xi & HOTS Built-In
 # ⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮⋮
+# D
 
 api.roblox.com 
 apis.roblox.com 
 assetdelivery.roblox.com 
 assetgame.roblox.com 
+
 battle.net 
 blizzard.com 
+
 cdn.cloudflare.steamstatic.com 
 cdn.steamstatic.com 
+
 crazygames.com 
+
 discord.com 
 discord.gg 
 discord.media 
 discordapp.com 
 discordapp.net 
 discordstatus.com 
+
 ea.com 
 easyanticheat.net 
 ecsv2.roblox.com 
 epicgames.com 
 epicgames.dev 
+
 fortnite.com 
 friv.com 
+
 gamejoin.roblox.com 
 games.roblox.com 
+
 garena.com 
 gog-galaxy.com 
 gog.com 
@@ -38,19 +47,38 @@ itch.io
 kick.com 
 king.com 
 leagueoflegends.com 
+
+# =================================================================================================================
+# M
+
 minecraft.net 
 minecraftservices.com 
 miniclip.com 
 mojang.com 
 moonton.com 
+
+# =================================================================================================================
+# N
 nintendo-europe.com 
 nintendo.com 
 nintendo.net 
+
+# =================================================================================================================
+# O
+
 origin.com 
+
+# =================================================================================================================
+# P
+
 playstation.com 
 playstationnetwork.com 
 playvalorant.com 
 poki.com 
+
+# =================================================================================================================
+# R
+
 rbxcdn.com 
 rbxcdn.net 
 riotcdn.net 
@@ -100,12 +128,17 @@ www.steamcommunity.com
 www.steampowered.com 
 www.supercell.com 
 www.twitch.tv 
+
+# =================================================================================================================
+# U
+
 www.ubisoft.com 
 www.xbox.com 
 www.y8.com 
 xbox.com 
 xboxlive.com 
 y8.com 
+
 
 # === TWITCH ===
 # Sources: J0xi & HOTS Built-in
