@@ -4,7 +4,8 @@
 - Used by SwitchHosts as an added layer of network protection.
 
 > ToggleHosts's Website Blocker Generator (IPv4 & IPv6):
-> https://www.togglehosts.com/en/tools/block-websites-hosts-file-generator
+
+https://www.togglehosts.com/en/tools/block-websites-hosts-file-generator
 
 | Category | Raw URL  |
 |----------|----------|
