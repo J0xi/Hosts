@@ -24,7 +24,7 @@ https://www.togglehosts.com/en/tools/block-websites-hosts-file-generator
 | Religion  | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Religion.txt |                                                          
 | Search Engines | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Search%20Engines.txt |
 | Social Media | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Social%20Media.txt |
-| Social Media Proxies |                                                                |
+| Social Media Proxies | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Social%20Media%20Proxies.txt |
 | Sports               |                                                                |
 | Streaming            |                                                                |
 | Tabloids             |                                                                |
