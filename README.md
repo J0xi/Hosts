@@ -9,7 +9,7 @@ https://www.togglehosts.com/en/tools/block-websites-hosts-file-generator
 
 | Category | Raw URL  |
 |----------|----------|
-| AI 🤖    |  https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-AI.txt     |
+| AI    |  https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-AI.txt     |
 | Ads   |  https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Ads.txt    | 
 | Adult |  https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Adult.txt  |
 | Browsers | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Browsers.txt |
@@ -19,8 +19,8 @@ https://www.togglehosts.com/en/tools/block-websites-hosts-file-generator
 | Downloads | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Downloads.txt |
 | Gambling  | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Gambling.txt  |
 | Gaming    | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Gaming.txt  |
-| News      |                                                                           |
-| Piracy    |                                                                           |
+| News      | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-News.txt    |
+| Piracy    |  https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Piracy.txt |
 | Religion  |                                                                           |
 | Search Engines       |                                                                |
 | Social Media |                                                                        |
