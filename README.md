@@ -22,7 +22,7 @@ https://www.togglehosts.com/en/tools/block-websites-hosts-file-generator
 | News      | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-News.txt    |
 | Piracy    |  https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Piracy.txt |
 | Religion  |                                                                           |
-| Search Engines       |                                                                |
+| Search Engines | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Search%20Engines.txt |
 | Social Media |                                                                        |
 | Social Media Proxies |                                                                |
 | Sports               |                                                                |
