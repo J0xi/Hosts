@@ -28,5 +28,6 @@ https://www.togglehosts.com/en/tools/block-websites-hosts-file-generator
 | Sports | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Sports.txt |
 | Streaming | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Streaming.txt |
 | Tabloids | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Tabloids.txt |
+| Trivia |  |
 | VPNs |                                                                |
 | Video Hosting |                                                                |
