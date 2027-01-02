@@ -30,4 +30,4 @@ https://www.togglehosts.com/en/tools/block-websites-hosts-file-generator
 | Tabloids | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Tabloids.txt |
 | Trivia | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Tabloids.txt  |
 | VPNs | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-VPNs.txt |
-| Video Hosting |                                                                |
+| Video Hosting | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-VPNs.txt |
