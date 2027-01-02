@@ -16,7 +16,7 @@ https://www.togglehosts.com/en/tools/block-websites-hosts-file-generator
 | Chat     | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Chat.txt |
 | Commerce | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Commerce.txt |
 | Dating   | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Dating.txt   |
-| Downloads |                                                                           |
+| Downloads | https://raw.githubusercontent.com/J0xi/Hosts/refs/heads/main/J0xi-Downloads.txt |
 | Gambling  |                                                                           |
 | Gaming    |                                                                           |
 | News      |                                                                           |
